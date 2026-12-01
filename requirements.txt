@@ -1,0 +1,6 @@
+pydicom
+SimpleITK
+plotly
+scikit-image
+matplotlib
+numpy
