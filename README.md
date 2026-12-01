@@ -29,7 +29,8 @@ Los scripts 03 y 04 buscan `MRHead*.nrrd` en tu Google Drive y guardan los resul
 Python · pydicom · SimpleITK · scikit-image · Matplotlib · Plotly
 
 ## Resultados
-Agregá aquí capturas (`output/MRHead_tres_cortes.png`) para mostrar el resultado.
+Agregá aquí capturas (`output/MRH<img width="2250" height="750" alt="MRHead_tres_cortes" src="https://github.com/user-attachments/assets/c52f7dce-ea9f-4cd3-a5b3-2992dac456f6" />
+ead_tres_cortes.png`) para mostrar el resultado.
 
 ## Aviso de privacidad
 No se incluyen archivos DICOM originales. La anonimización implementada es **básica** y no reemplaza un perfil completo (DICOM PS3.15).
